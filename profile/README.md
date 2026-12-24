@@ -1,4 +1,4 @@
-# Welcome to Spyral 😀
+# Welcome to Heleym 😀
 
 AI is advancing quickly, but building and scaling AI systems is still very expensive and highly complex. Only a handful of large organizations have the resources to train and productionize state-of-the-art models, while smaller teams rarely have the means to do ground-breaking research.
 
